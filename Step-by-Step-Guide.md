@@ -12,13 +12,13 @@ Save `ncbi-blast-2.9.0+-x64-linux.tar.gz` in the local directory
 
 To install, simply extract the downloaded package after placing it under a desired directory. This can be accomplished by a single tar command, or a combination of gunzip and tar commands in Unix/Linux terminal.
 
-`$ tar zxvpf ncbi-blast+2.2.29-x64-linux.tar.gz`
+`$ tar zxvpf ncbi-blast-2.9.0+-x64-linux.tar.gz`
 
 #### Step 1B: Configuration of NCBI BLAST+ executables
 
 Under bash, the following command appends the path to the new BLAST bin directory to the existing PATH setting:
 
-`$ export PATH=$PATH:$HOME/ncbi-blast-2.2.29+/bin`
+`$ export PATH=$PATH:$HOME/ncbi-blast-2.9.0+/bin`
 
 #### Step 2a: R dependency package installation 
 

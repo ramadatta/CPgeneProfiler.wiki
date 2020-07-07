@@ -2,9 +2,9 @@
 
 `CPgeneProfiler` uses `NCBI BLAST+` installed in Unix/Linux system and `R` framework to profile CP genes from genome assemblies. Currently, `CPgeneProfiler` database includes the following CP gene families: IMI, IMP, KPC, NDM, OXA, VIM
 
-## Installation (Reference: [Standalone BLAST Setup for Unix](https://www.ncbi.nlm.nih.gov/books/NBK52640/))
+## Installation 
 
-#### Step 1A: Linux package installation 
+#### Step 1A: Linux package installation (Reference: [Standalone BLAST Setup for Unix](https://www.ncbi.nlm.nih.gov/books/NBK52640/))
 
 Go to page: https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/2.9.0/
 
@@ -76,7 +76,9 @@ Ensure you have installed the package properly by running following command in R
 
 `> download.file(url, destfile)`
 
- #### Step 6: Run the package in console providing folder location of fasta files and database
+ #### Step 6: Make sure "testData" folder is downloaded along with the package. 
 
-`> CPgeneProfiler("/path/Multiple_FastaFiles_Location/","/home/user/db/")`
+ #### Step 7: Run the `CPgeneProfiler` package in console providing fasta file folder location and ARG-annot database location
+
+`> CPgeneProfiler("/home/user/testData/fasta","/home/user/testData/db/")`
 
